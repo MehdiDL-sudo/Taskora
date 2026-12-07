@@ -9,17 +9,35 @@
     <title>Document</title>
 </head>
 
+<div class="bg-[#F6F4EF] min-h-screen flex items-center justify-center p-5">
 
+    <div class="bg-white rounded-[20px] p-8 shadow-sm w-full max-w-md">
 
+        <h1 class="text-[#242A27] text-2xl font-bold mb-6">
+            Enter Your Number
+        </h1>
 
+        <form action="#" method="get">
 
+            <input
+                type="number"
+                name="number"
+                placeholder="Enter your number"
+                required
+                class="w-full bg-[#F6F8F5] border border-[#D5DFD5] text-[#242A27] placeholder:text-[#9AA69B] rounded-xl px-4 py-3 outline-none focus:border-[#84A98C] focus:ring-4 focus:ring-[#84A98C]/20 transition mb-5"
+            >
 
-<form class="flex items-center gap[0.75rem] flex-wrap w-[600px] m-auto p-[1.5rem] bg-gray-500">
-    <label for="id">ID:</label>
-    <input type="text" placeholder="Enter Number...." required>
-    <button type="submit">Search</button>
-</form>
+            <button
+                type="submit"
+                class="bg-[#84A98C] hover:bg-[#6F9879] text-white rounded-xl px-6 py-3 transition w-full cursor-pointer">
+                Submit
+            </button>
 
+        </form>
+
+    </div>
+
+</div>
 </body>
 
 </html>
